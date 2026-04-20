@@ -1,0 +1,4 @@
+//MO211-212.TXT ANA00211 TO ANA00212
+tb_versements_client		TAR	1527	nouvelle taille enregistrement : 1527
+tb_versements_client	id_Bon_Trasfert_de_Fonds	RUB+		id_Bon_Trasfert_de_Fonds est une nouvelle clé
+tb_versements_client	Etat_de_Transfert	RUB+		Etat_de_Transfert est une nouvelle rubrique

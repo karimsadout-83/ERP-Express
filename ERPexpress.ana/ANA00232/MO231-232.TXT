@@ -1,0 +1,5 @@
+//MO231-232.TXT ANA00231 TO ANA00232
+tb_depot		TAR	2675	nouvelle taille enregistrement : 2675
+tb_depot	ID_TRESORERIES	CLEU*		la rubrique ID_TRESORERIES est maintenant une clé
+tb_depot	ID_VERSEMENTS	CLEU*		la rubrique ID_VERSEMENTS est maintenant une clé
+tb_depot	ID_BON_ENTREE_SORTIE	RUB+		ID_BON_ENTREE_SORTIE est une nouvelle clé

@@ -1,0 +1,3 @@
+//MO284-285.TXT ANA00284 TO ANA00285
+tb_tresorerie		TAR	1442	nouvelle taille enregistrement : 1442
+tb_tresorerie	Etat_Bancaire	CNW	Chaîne unicode$Chaîne	la rubrique Etat_Bancaire a pour nouveau type Chaîne unicode

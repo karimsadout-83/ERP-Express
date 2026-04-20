@@ -1,0 +1,2 @@
+//MO255-256.TXT ANA00255 TO ANA00256
+tb_stock	id_Composee	RUB+		id_Composee est une nouvelle clé

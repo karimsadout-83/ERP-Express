@@ -1,0 +1,2 @@
+//MO287-288.TXT ANA00287 TO ANA00288
+tb_droits_utilisateur		NFI		nouveau fichier

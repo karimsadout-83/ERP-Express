@@ -1,0 +1,9 @@
+1- Modify all SQL requests in condition clause by adding a BY_ID_DEPO Condition.
+2- Ajouter un champ pour QTE PAR UNITE DE CONDISIENEMENT dans nouveau ENTREE / SORTIE .
+3- إضافة شاشة لعرض الكميات المخزن كل حصة على حدى .
+4- Supprime la REMISE dans RETOUR CLIENT
+ 
+
+
+ 
+ 

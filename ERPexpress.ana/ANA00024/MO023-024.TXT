@@ -1,0 +1,3 @@
+//MO023-024.TXT ANA00023 TO ANA00024
+tb_produit		NFI		nouveau fichier
+tb_produit		FIC-	tb_produit	Fichier supprimé tb_produit

@@ -1,0 +1,3 @@
+//MO129-130.TXT ANA00129 TO ANA00130
+tb_comptes		NFI		nouveau fichier
+tb_comptes		FIC-	tb_comptes	Fichier supprimé tb_comptes

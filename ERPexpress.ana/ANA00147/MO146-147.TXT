@@ -1,0 +1,3 @@
+//MO146-147.TXT ANA00146 TO ANA00147
+tb_user		TAR	804	nouvelle taille enregistrement : 804
+tb_user	Depot	RUB+		Depot est une nouvelle clé

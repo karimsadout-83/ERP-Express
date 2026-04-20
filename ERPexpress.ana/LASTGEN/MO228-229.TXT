@@ -1,0 +1,3 @@
+//MO228-229.TXT ANA00228 TO ANA00229
+tb_mouvements_stock	id_Bon_Entree_Sortie	CNW	Entier non signé sur 8 octets$Entier sur 8 octets	la rubrique id_Bon_Entree_Sortie a pour nouveau type Entier non signé sur 8 octets
+tb_bon_entree_sortie	id_Bon_Entree_Sortie	CNW	Entier non signé sur 8 octets$Entier sur 8 octets	la rubrique id_Bon_Entree_Sortie a pour nouveau type Entier non signé sur 8 octets

@@ -1,0 +1,3 @@
+//MO040-041.TXT ANA00040 TO ANA00041
+tb_facture		TAR	727	nouvelle taille enregistrement : 727
+tb_facture	Details_Payment	RUB+		Details_Payment est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO236-237.TXT ANA00236 TO ANA00237
+TB_BON_RECEPTION		BASE		La base du fichier est passée de HFSQL Client/Serveur à HFSQL Classic
+TB_BON_RECEPTION		FCNX-	Connexion_DB_Localhost	

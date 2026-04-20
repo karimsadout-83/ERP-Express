@@ -1,0 +1,4 @@
+//MO207-208.TXT ANA00207 TO ANA00208
+tb_client		TAR	3130	nouvelle taille enregistrement : 3130
+tb_client		IDE-*		fichier sans identifiant
+tb_client	id	RUB-		la clé id est supprimée

@@ -1,0 +1,2 @@
+//MO147-148.TXT ANA00147 TO ANA00148
+Contrainte_Utilisateurs_Permissions		NWL	tb_user (id_user) et tb_permissions_autorisations (id_User)	Nouvelle liaison entre les fichiers tb_user (id_user) et tb_permissions_autorisations (id_User)

@@ -1,0 +1,2 @@
+//MO193-194.TXT ANA00193 TO ANA00194
+tb_employee		FIC-	tb_employee	Fichier supprimé tb_employee

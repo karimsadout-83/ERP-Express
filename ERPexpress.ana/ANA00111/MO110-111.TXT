@@ -1,0 +1,9 @@
+//MO110-111.TXT ANA00110 TO ANA00111
+tb_depot		TAR	2613	nouvelle taille enregistrement : 2613
+tb_depot	Compteur_Encaissement_Decaissement	RUB+		Compteur_Encaissement_Decaissement est une nouvelle rubrique
+tb_depot	Compteur_Bon_Versement	RUB+		Compteur_Bon_Versement est une nouvelle rubrique
+tb_versements_client		IDE-		fichier sans identifiant
+tb_versements_client	id_versements_client	CNW	Entier sur 4 octets$Identifiant automatique (4 octets)	la rubrique id_versements_client a pour nouveau type Entier sur 4 octets
+tb_versements_client	num_bon_versement	CLEN		la rubrique num_bon_versement est maintenant une clé
+tb_tresorerie		IDE-		fichier sans identifiant
+tb_tresorerie	id_tresorerie	CNW	Entier sur 4 octets$Identifiant automatique (4 octets)	la rubrique id_tresorerie a pour nouveau type Entier sur 4 octets

@@ -1,0 +1,2 @@
+//MO104-105.TXT ANA00104 TO ANA00105
+tb_tresorerie		FIC-	tb_tresorerie	Fichier supprimé tb_tresorerie

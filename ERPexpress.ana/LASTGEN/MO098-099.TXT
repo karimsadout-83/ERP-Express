@@ -1,0 +1,3 @@
+//MO098-099.TXT ANA00098 TO ANA00099
+tb_bon_entree_sortie		TAR	597	nouvelle taille enregistrement : 597
+tb_bon_entree_sortie	Reference	RUB+		Reference est une nouvelle rubrique

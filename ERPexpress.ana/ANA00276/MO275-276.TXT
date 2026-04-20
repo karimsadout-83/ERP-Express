@@ -1,0 +1,3 @@
+//MO275-276.TXT ANA00275 TO ANA00276
+tb_permissions_autorisations		TAR	1061	nouvelle taille enregistrement : 1061
+tb_permissions_autorisations	id_autorisations	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_autorisations a pour nouveau type Identifiant automatique (8 oct

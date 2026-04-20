@@ -1,0 +1,3 @@
+//MO225-226.TXT ANA00225 TO ANA00226
+tb_Bon_Transfer_Fonds		TAR	443	nouvelle taille enregistrement : 443
+tb_Bon_Transfer_Fonds	Lock	RUB+		Lock est une nouvelle rubrique

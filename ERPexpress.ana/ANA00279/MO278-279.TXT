@@ -1,0 +1,3 @@
+//MO278-279.TXT ANA00278 TO ANA00279
+TB_BON_RECEPTION		TAR	1226	nouvelle taille enregistrement : 1226
+TB_BON_RECEPTION	Type_Piece	RUB+		Type_Piece est une nouvelle rubrique

@@ -1,0 +1,17 @@
+//MO282-283.TXT ANA00282 TO ANA00283
+tb_mouvements_stock		TAR	1013	nouvelle taille enregistrement : 1013
+tb_mouvements_stock	Num_Bon_Entree_Sortie	CLEN*		la rubrique Num_Bon_Entree_Sortie est maintenant une clé
+tb_mouvements_stock	Status	CLEN*		la rubrique Status est maintenant une clé
+tb_mouvements_stock	Unite	RUB+		Unite est une nouvelle rubrique
+tb_mouvements_stock	Prix_U_HT	RUB+		Prix_U_HT est une nouvelle rubrique
+tb_mouvements_stock	Montant_HT	RUB+		Montant_HT est une nouvelle rubrique
+tb_mouvements_stock	Taux_TVA	RUB+		Taux_TVA est une nouvelle rubrique
+tb_mouvements_stock	Montant_TVA	RUB+		Montant_TVA est une nouvelle rubrique
+tb_mouvements_stock	Prix_U_TTC	RUB+		Prix_U_TTC est une nouvelle rubrique
+tb_mouvements_stock	Montant_TTC	RUB+		Montant_TTC est une nouvelle rubrique
+tb_mouvements_stock	Taux_Remise	RUB+		Taux_Remise est une nouvelle rubrique
+tb_mouvements_stock	Montant_Remise	RUB+		Montant_Remise est une nouvelle rubrique
+tb_mouvements_stock	Colisage	RUB+		Colisage est une nouvelle rubrique
+tb_mouvements_stock	Quantité_conditionnee	RUB+		Quantité_conditionnee est une nouvelle rubrique
+tb_mouvements_stock	id_Founisseur	RUB+		id_Founisseur est une nouvelle clé
+tb_mouvements_stock	Expediteur	RUB+		Expediteur est une nouvelle clé

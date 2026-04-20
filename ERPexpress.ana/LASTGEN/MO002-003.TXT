@@ -1,0 +1,3 @@
+//MO002-003.TXT ANA00002 TO ANA00003
+tb_facture		TAR	398	nouvelle taille enregistrement : 398
+tb_facture	id_depot	RUB+		id_depot est une nouvelle clé

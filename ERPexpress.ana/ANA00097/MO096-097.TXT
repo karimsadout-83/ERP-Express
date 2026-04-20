@@ -1,0 +1,3 @@
+//MO096-097.TXT ANA00096 TO ANA00097
+tb_mouvements_stock		TAR	672	nouvelle taille enregistrement : 672
+tb_mouvements_stock	Document	RUB+		Document est une nouvelle rubrique

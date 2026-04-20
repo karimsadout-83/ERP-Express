@@ -1,0 +1,3 @@
+//MO153-154.TXT ANA00153 TO ANA00154
+tb_Stat_VentesParCategories		TAR	133	nouvelle taille enregistrement : 133
+tb_Stat_VentesParCategories	jjkj	RUB+		jjkj est une nouvelle rubrique

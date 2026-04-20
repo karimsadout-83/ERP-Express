@@ -1,0 +1,3 @@
+//MO186-187.TXT ANA00186 TO ANA00187
+tb_client		TAR	3130	nouvelle taille enregistrement : 3130
+tb_client	id_vendeur	RUB+		id_vendeur est une nouvelle clé

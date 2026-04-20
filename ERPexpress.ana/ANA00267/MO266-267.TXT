@@ -1,0 +1,2 @@
+//MO266-267.TXT ANA00266 TO ANA00267
+tb_devices	Token	CLEU*		la rubrique Token est maintenant une clé

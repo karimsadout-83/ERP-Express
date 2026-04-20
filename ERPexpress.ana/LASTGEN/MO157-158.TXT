@@ -1,0 +1,4 @@
+//MO157-158.TXT ANA00157 TO ANA00158
+tb_facture		TAR	854	nouvelle taille enregistrement : 854
+tb_facture	id_vendeur	RUB+		id_vendeur est une nouvelle clé
+tb_facture	Vendeur	RUB+		Vendeur est une nouvelle clé

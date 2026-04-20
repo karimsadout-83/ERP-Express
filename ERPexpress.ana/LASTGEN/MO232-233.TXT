@@ -1,0 +1,3 @@
+//MO232-233.TXT ANA00232 TO ANA00233
+tb_bon_entree_sortie		TAR	673	nouvelle taille enregistrement : 673
+tb_bon_entree_sortie	Status	CNW	Chaîne unicode$Chaîne	la rubrique Status a pour nouveau type Chaîne unicode

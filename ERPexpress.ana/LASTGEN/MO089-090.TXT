@@ -1,0 +1,3 @@
+//MO089-090.TXT ANA00089 TO ANA00090
+tb_ligne_facture		NFI		nouveau fichier
+tb_ligne_facture		FIC-	tb_ligne_facture	Fichier supprimé tb_ligne_facture

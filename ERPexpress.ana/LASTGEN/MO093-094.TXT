@@ -1,0 +1,3 @@
+//MO093-094.TXT ANA00093 TO ANA00094
+tb_depot		NFI		nouveau fichier
+tb_depot		FIC-	tb_depot	Fichier supprimé tb_depot

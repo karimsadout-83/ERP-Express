@@ -1,0 +1,2 @@
+//MO055-056.TXT ANA00055 TO ANA00056
+tb_timestamp		FIC-	tb_timestamp	Fichier supprimé tb_timestamp

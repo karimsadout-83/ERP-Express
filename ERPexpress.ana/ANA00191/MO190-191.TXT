@@ -1,0 +1,3 @@
+//MO190-191.TXT ANA00190 TO ANA00191
+tb_stock		TAR	746	nouvelle taille enregistrement : 746
+tb_stock	Quantite_initial	RUB+		Quantite_initial est une nouvelle rubrique

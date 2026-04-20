@@ -1,0 +1,3 @@
+//MO065-066.TXT ANA00065 TO ANA00066
+tb_stock		NFI		nouveau fichier
+tb_stock		FIC-	tb_stock	Fichier supprimé tb_stock

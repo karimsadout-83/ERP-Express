@@ -1,0 +1,3 @@
+//MO288-289.TXT ANA00288 TO ANA00289
+tb_droits_utilisateur		TAR	492	nouvelle taille enregistrement : 492
+tb_droits_utilisateur	Autorisation	RUB+		Autorisation est une nouvelle clé

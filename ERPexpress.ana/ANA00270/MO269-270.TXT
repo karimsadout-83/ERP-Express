@@ -1,0 +1,2 @@
+//MO269-270.TXT ANA00269 TO ANA00270
+tb_lots_produit	id_produitnum_lot	RUB+		id_produitnum_lot est une nouvelle clé

@@ -1,0 +1,5 @@
+//MO107-108.TXT ANA00107 TO ANA00108
+tb_tresorerie		TAR	1143	nouvelle taille enregistrement : 1143
+tb_tresorerie	Etat_Bancaire	RUB+		Etat_Bancaire est une nouvelle rubrique
+tb_tresorerie	Lock	RUB+		Lock est une nouvelle rubrique
+tb_etat_bancaire		NFI		nouveau fichier

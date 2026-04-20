@@ -1,0 +1,2 @@
+//MO160-161.TXT ANA00160 TO ANA00161
+Contrainte_bon_entree_sortie_mouvements_stock		NWL	tb_bon_entree_sortie (id_Bon_Entree_Sortie) et tb_mouvements_stock (id_Bon_Entree_Sortie)	Nouvelle liaison entre les fichiers tb_bon_entree_sortie (id_Bon_Entree_Sortie) et tb_mouvements_stock (id_Bon_Entree_Sortie)

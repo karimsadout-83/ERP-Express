@@ -1,0 +1,4 @@
+//MO246-247.TXT ANA00246 TO ANA00247
+TB_LIGNES_BON_RECEPTION		TAR	354	nouvelle taille enregistrement : 354
+TB_LIGNES_BON_RECEPTION	Expediteur	NNR	ems	ATTENTION : la rubrique ems a pour nouveau nom Expediteur
+TB_LIGNES_BON_RECEPTION	Expediteur	TAI+	50	la rubrique Expediteur a comme nouvelle taille 101 au lieu de 51

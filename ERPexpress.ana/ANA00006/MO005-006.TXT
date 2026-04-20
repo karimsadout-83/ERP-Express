@@ -1,0 +1,49 @@
+//MO005-006.TXT ANA00005 TO ANA00006
+tb_categorie_produit		NFI		nouveau fichier
+tb_client		NFI		nouveau fichier
+tb_colisage_produit		NFI		nouveau fichier
+tb_comptabilite_client		NFI		nouveau fichier
+tb_depot		NFI		nouveau fichier
+tb_employee		NFI		nouveau fichier
+tb_facture		NFI		nouveau fichier
+tb_familles_produit		NFI		nouveau fichier
+tb_fournisseur		NFI		nouveau fichier
+tb_ligne_facture		NFI		nouveau fichier
+tb_lots_produit		NFI		nouveau fichier
+tb_mode_payment		NFI		nouveau fichier
+tb_mouvements_stock		NFI		nouveau fichier
+tb_permissions		NFI		nouveau fichier
+tb_produit		NFI		nouveau fichier
+tb_roles_users		NFI		nouveau fichier
+tb_stock		NFI		nouveau fichier
+tb_taux_tva		NFI		nouveau fichier
+tb_type_client		NFI		nouveau fichier
+tb_type_facture		NFI		nouveau fichier
+tb_unite_produit		NFI		nouveau fichier
+tb_user		NFI		nouveau fichier
+tb_users		NFI		nouveau fichier
+tb_versements_client		NFI		nouveau fichier
+tb_categorie_produit		FIC-	tb_categorie_produit	Fichier supprimé tb_categorie_produit
+tb_client		FIC-	tb_client	Fichier supprimé tb_client
+tb_colisage_produit		FIC-	tb_colisage_produit	Fichier supprimé tb_colisage_produit
+tb_comptabilite_client		FIC-	tb_comptabilite_client	Fichier supprimé tb_comptabilite_client
+tb_depot		FIC-	tb_depot	Fichier supprimé tb_depot
+tb_employee		FIC-	tb_employee	Fichier supprimé tb_employee
+tb_facture		FIC-	tb_facture	Fichier supprimé tb_facture
+tb_familles_produit		FIC-	tb_familles_produit	Fichier supprimé tb_familles_produit
+tb_fournisseur		FIC-	tb_fournisseur	Fichier supprimé tb_fournisseur
+tb_ligne_facture		FIC-	tb_ligne_facture	Fichier supprimé tb_ligne_facture
+tb_lots_produit		FIC-	tb_lots_produit	Fichier supprimé tb_lots_produit
+tb_mode_payment		FIC-	tb_mode_payment	Fichier supprimé tb_mode_payment
+tb_mouvements_stock		FIC-	tb_mouvements_stock	Fichier supprimé tb_mouvements_stock
+tb_permissions		FIC-	tb_permissions	Fichier supprimé tb_permissions
+tb_produit		FIC-	tb_produit	Fichier supprimé tb_produit
+tb_roles_users		FIC-	tb_roles_users	Fichier supprimé tb_roles_users
+tb_stock		FIC-	tb_stock	Fichier supprimé tb_stock
+tb_taux_tva		FIC-	tb_taux_tva	Fichier supprimé tb_taux_tva
+tb_type_client		FIC-	tb_type_client	Fichier supprimé tb_type_client
+tb_type_facture		FIC-	tb_type_facture	Fichier supprimé tb_type_facture
+tb_unite_produit		FIC-	tb_unite_produit	Fichier supprimé tb_unite_produit
+tb_user		FIC-	tb_user	Fichier supprimé tb_user
+tb_users		FIC-	tb_users	Fichier supprimé tb_users
+tb_versements_client		FIC-	tb_versements_client	Fichier supprimé tb_versements_client

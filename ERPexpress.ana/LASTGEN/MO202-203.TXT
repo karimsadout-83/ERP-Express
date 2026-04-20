@@ -1,0 +1,3 @@
+//MO202-203.TXT ANA00202 TO ANA00203
+tb_depot		TAR	2654	nouvelle taille enregistrement : 2654
+tb_depot	Compteur_Bon_Versement	CNW	Entier sur 4 octets$Entier sur 8 octets	la rubrique Compteur_Bon_Versement a pour nouveau type Entier sur 4 octets

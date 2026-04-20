@@ -1,0 +1,8 @@
+//MO111-112.TXT ANA00111 TO ANA00112
+tb_versements_client		TAR	800	nouvelle taille enregistrement : 800
+tb_versements_client	id_Tresorerie	RUB+		id_Tresorerie est une nouvelle clé
+tb_versements_client	Id_Compte	RUB+		Id_Compte est une nouvelle rubrique
+tb_versements_client	Date_Valeur	RUB+		Date_Valeur est une nouvelle rubrique
+tb_versements_client	Document	RUB+		Document est une nouvelle rubrique
+tb_versements_client	Etat_Bancaire	RUB+		Etat_Bancaire est une nouvelle rubrique
+tb_comptes		NFI		nouveau fichier

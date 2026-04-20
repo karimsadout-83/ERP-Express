@@ -1,0 +1,2 @@
+//MO018-019.TXT ANA00018 TO ANA00019
+tb_versements_client	date_versement	CLEN		la rubrique date_versement est maintenant une clé

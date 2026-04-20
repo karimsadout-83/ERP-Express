@@ -1,0 +1,9 @@
+//MO277-278.TXT ANA00277 TO ANA00278
+TB_BON_RECEPTION		TAR	1175	nouvelle taille enregistrement : 1175
+TB_BON_RECEPTION	Total_HT	RUB+		Total_HT est une nouvelle rubrique
+TB_BON_RECEPTION	Total_TVA	RUB+		Total_TVA est une nouvelle rubrique
+TB_BON_RECEPTION	Total_TTC	RUB+		Total_TTC est une nouvelle rubrique
+TB_BON_RECEPTION	Mode_Payement	RUB+		Mode_Payement est une nouvelle rubrique
+TB_BON_RECEPTION	Details_Payment	RUB+		Details_Payment est une nouvelle rubrique
+TB_BON_RECEPTION	Regle	RUB+		Regle est une nouvelle rubrique
+TB_BON_RECEPTION	Lock	RUB+		Lock est une nouvelle rubrique

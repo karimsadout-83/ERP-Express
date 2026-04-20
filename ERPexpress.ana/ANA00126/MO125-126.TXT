@@ -1,0 +1,5 @@
+//MO125-126.TXT ANA00125 TO ANA00126
+tb_permissions_fenetres		NFI		nouveau fichier
+tb_permissions_options		NFI		nouveau fichier
+tb_permissions_fenetres		FIC-	tb_permissions_fenetres	Fichier supprimé tb_permissions_fenetres
+tb_permissions_options		FIC-	tb_permissions_options	Fichier supprimé tb_permissions_options

@@ -1,0 +1,3 @@
+//MO197-198.TXT ANA00197 TO ANA00198
+tb_facture		NFI		nouveau fichier
+tb_facture		FIC-	tb_facture	Fichier supprimé tb_facture

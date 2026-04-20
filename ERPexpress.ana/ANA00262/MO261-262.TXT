@@ -1,0 +1,2 @@
+//MO261-262.TXT ANA00261 TO ANA00262
+tb_bon_entree_sortie	id_Depot	CNW	Entier non signé sur 8 octets$Entier sur 8 octets	la rubrique id_Depot a pour nouveau type Entier non signé sur 8 octets

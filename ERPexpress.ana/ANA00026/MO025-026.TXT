@@ -1,0 +1,5 @@
+//MO025-026.TXT ANA00025 TO ANA00026
+tb_ligne_facture		TAR	436	nouvelle taille enregistrement : 436
+tb_ligne_facture	Quantite	CNW	Monétaire$Entier sur 4 octets	la rubrique Quantite a pour nouveau type Monétaire
+tb_ligne_facture	Taux_Remise	CNW	Monétaire$Entier sur 4 octets	la rubrique Taux_Remise a pour nouveau type Monétaire
+tb_ligne_facture	Taux_TVA	CNW	Monétaire$Entier sur 4 octets	la rubrique Taux_TVA a pour nouveau type Monétaire

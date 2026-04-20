@@ -1,0 +1,3 @@
+//MO177-178.TXT ANA00177 TO ANA00178
+tb_versements_client		TAR	1404	nouvelle taille enregistrement : 1404
+tb_versements_client	Remarques	RUB+		Remarques est une nouvelle rubrique

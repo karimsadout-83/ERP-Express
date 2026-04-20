@@ -1,0 +1,4 @@
+//MO165-166.TXT ANA00165 TO ANA00166
+tb_depot		TAR	2642	nouvelle taille enregistrement : 2642
+tb_depot	ID_TRESORERIES	RUB+		ID_TRESORERIES est une nouvelle clé
+tb_depot	ID_VERSEMENTS	RUB+		ID_VERSEMENTS est une nouvelle clé

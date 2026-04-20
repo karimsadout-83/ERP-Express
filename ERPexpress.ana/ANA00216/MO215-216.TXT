@@ -1,0 +1,7 @@
+//MO215-216.TXT ANA00215 TO ANA00216
+tb_Bon_Transfer_Fonds		TAR	420	nouvelle taille enregistrement : 420
+tb_Bon_Transfer_Fonds	Etat	RUB+		Etat est une nouvelle rubrique
+tb_Bon_Transfer_Fonds	Saise_par	RUB+		Saise_par est une nouvelle rubrique
+tb_Bon_Transfer_Fonds	Saisie_le	RUB+		Saisie_le est une nouvelle rubrique
+tb_Bon_Transfer_Fonds	modifie_par	RUB+		modifie_par est une nouvelle rubrique
+tb_Bon_Transfer_Fonds	Modifie_le	RUB+		Modifie_le est une nouvelle rubrique

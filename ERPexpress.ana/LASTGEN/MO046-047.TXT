@@ -1,0 +1,13 @@
+//MO046-047.TXT ANA00046 TO ANA00047
+tb_lots_produit		TAR	976	nouvelle taille enregistrement : 976
+tb_lots_produit	prix_u_HT	RUB+		prix_u_HT est une nouvelle rubrique
+tb_lots_produit	id_TVA	RUB+		id_TVA est une nouvelle rubrique
+tb_lots_produit	prix_u_TTC	RUB+		prix_u_TTC est une nouvelle rubrique
+tb_lots_produit	produit_bloque	RUB+		produit_bloque est une nouvelle rubrique
+tb_lots_produit	REMISE	RUB+		REMISE est une nouvelle rubrique
+tb_lots_produit	Taux_REMISE	RUB+		Taux_REMISE est une nouvelle rubrique
+tb_lots_produit	REMISE_ANNUELLE	RUB+		REMISE_ANNUELLE est une nouvelle rubrique
+tb_lots_produit	Promo	RUB+		Promo est une nouvelle rubrique
+tb_lots_produit	taux_tva	RUB-		la rubrique taux_tva est supprimée
+tb_lots_produit	prix_unitaire_ht	RUB-		la rubrique prix_unitaire_ht est supprimée
+tb_lots_produit	prix_unitaire_ttc	RUB-		la rubrique prix_unitaire_ttc est supprimée

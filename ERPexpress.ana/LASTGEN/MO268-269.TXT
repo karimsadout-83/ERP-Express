@@ -1,0 +1,3 @@
+//MO268-269.TXT ANA00268 TO ANA00269
+tb_versements_client		TAR	1631	nouvelle taille enregistrement : 1631
+tb_versements_client	Status	TAI+	2	la rubrique Status a comme nouvelle taille 104 au lieu de 102

@@ -1,0 +1,2 @@
+//MO134-135.TXT ANA00134 TO ANA00135
+tb_produit	id_categorie_produit2	RUB-		la clé id_categorie_produit2 est supprimée

@@ -1,0 +1,3 @@
+//MO058-059.TXT ANA00058 TO ANA00059
+tb_depot		TAR	2466	nouvelle taille enregistrement : 2466
+tb_depot	siteweb	RUB+		siteweb est une nouvelle rubrique

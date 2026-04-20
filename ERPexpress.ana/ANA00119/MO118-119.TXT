@@ -1,0 +1,2 @@
+//MO118-119.TXT ANA00118 TO ANA00119
+tb_motif_encaissement_decaissement		NFI		nouveau fichier

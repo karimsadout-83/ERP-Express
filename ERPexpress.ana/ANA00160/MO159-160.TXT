@@ -1,0 +1,4 @@
+//MO159-160.TXT ANA00159 TO ANA00160
+tb_depot	DOSSIER	CLEN*		la rubrique DOSSIER est maintenant une clé
+tb_depot	code_depot	CLEN*		la rubrique code_depot est maintenant une clé
+tb_depot	nom_depot	CLEN*		la rubrique nom_depot est maintenant une clé

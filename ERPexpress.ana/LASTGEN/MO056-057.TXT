@@ -1,0 +1,3 @@
+//MO056-057.TXT ANA00056 TO ANA00057
+tb_depot		TAR	2364	nouvelle taille enregistrement : 2364
+tb_depot	Siteweb	RUB-		la rubrique Siteweb est supprimée

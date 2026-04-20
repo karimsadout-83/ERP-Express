@@ -1,0 +1,4 @@
+//MO201-202.TXT ANA00201 TO ANA00202
+tb_depot		TAR	2658	nouvelle taille enregistrement : 2658
+tb_depot	Compteur_Encaissement_Decaissement	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique Compteur_Encaissement_Decaissement a pour nouveau type Entier sur 8 octets
+tb_depot	Compteur_Bon_Versement	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique Compteur_Bon_Versement a pour nouveau type Entier sur 8 octets

@@ -1,0 +1,3 @@
+//MO097-098.TXT ANA00097 TO ANA00098
+tb_bon_entree_sortie		TAR	546	nouvelle taille enregistrement : 546
+tb_bon_entree_sortie	Type_Mouvement	RUB+		Type_Mouvement est une nouvelle rubrique

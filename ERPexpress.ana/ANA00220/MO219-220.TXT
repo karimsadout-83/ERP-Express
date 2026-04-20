@@ -1,0 +1,2 @@
+//MO219-220.TXT ANA00219 TO ANA00220
+tb_versements_client	Etat_de_Transfert	CLEN*		la rubrique Etat_de_Transfert est maintenant une clé

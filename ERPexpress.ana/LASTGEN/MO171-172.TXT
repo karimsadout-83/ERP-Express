@@ -1,0 +1,3 @@
+//MO171-172.TXT ANA00171 TO ANA00172
+tb_versements_client		TAR	1002	nouvelle taille enregistrement : 1002
+tb_versements_client	id_versements_client	CNW	Entier non signé sur 8 octets$Entier sur 4 octets	la rubrique id_versements_client a pour nouveau type Entier non signé sur 8 octets

@@ -1,0 +1,3 @@
+//MO121-122.TXT ANA00121 TO ANA00122
+tb_permissions		NFI		nouveau fichier
+tb_permissions		FIC-	tb_permissions	Fichier supprimé tb_permissions

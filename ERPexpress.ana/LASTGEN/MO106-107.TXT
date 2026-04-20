@@ -1,0 +1,3 @@
+//MO106-107.TXT ANA00106 TO ANA00107
+tb_tresorerie		TAR	1091	nouvelle taille enregistrement : 1091
+tb_tresorerie	id_Depot	RUB+		id_Depot est une nouvelle rubrique

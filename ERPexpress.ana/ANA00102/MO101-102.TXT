@@ -1,0 +1,3 @@
+//MO101-102.TXT ANA00101 TO ANA00102
+tb_tresorerie		TAR	1171	nouvelle taille enregistrement : 1171
+tb_tresorerie	id_Client	RUB+		id_Client est une nouvelle rubrique

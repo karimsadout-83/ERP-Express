@@ -1,0 +1,49 @@
+//MO143-144.TXT ANA00143 TO ANA00144
+tb_categorie_produit		NFI		nouveau fichier
+tb_client		NFI		nouveau fichier
+tb_colisage_produit		NFI		nouveau fichier
+tb_comptabilite_client		NFI		nouveau fichier
+tb_depot		NFI		nouveau fichier
+tb_employee		NFI		nouveau fichier
+tb_facture		NFI		nouveau fichier
+tb_familles_produit		NFI		nouveau fichier
+tb_fournisseur		NFI		nouveau fichier
+tb_ligne_facture		NFI		nouveau fichier
+tb_lots_produit		NFI		nouveau fichier
+tb_mode_payment		NFI		nouveau fichier
+tb_mouvements_stock		NFI		nouveau fichier
+tb_permissions		NFI		nouveau fichier
+tb_produit		NFI		nouveau fichier
+tb_roles_users		NFI		nouveau fichier
+tb_stock		NFI		nouveau fichier
+tb_taux_tva		NFI		nouveau fichier
+tb_type_client		NFI		nouveau fichier
+tb_type_facture		NFI		nouveau fichier
+tb_unite_produit		NFI		nouveau fichier
+tb_user		NFI		nouveau fichier
+tb_users		NFI		nouveau fichier
+tb_versements_client		NFI		nouveau fichier
+tb_type_versement		NFI		nouveau fichier
+tb_timestamp		NFI		nouveau fichier
+tb_listener		NFI		nouveau fichier
+tb_stock_par_produit		NFI		nouveau fichier
+tb_bon_entree_sortie		NFI		nouveau fichier
+tb_devices		NFI		nouveau fichier
+tb_ligne_bon_entree_sortie		NFI		nouveau fichier
+tb_tresorerie		NFI		nouveau fichier
+tb_etat_bancaire		NFI		nouveau fichier
+tb_comptes		NFI		nouveau fichier
+tb_motif_encaissement_decaissement		NFI		nouveau fichier
+tb_libelle_encaissement_decaissement		NFI		nouveau fichier
+tb_fenetres		NFI		nouveau fichier
+tb_modules		NFI		nouveau fichier
+tb_permissions_autorisations		NFI		nouveau fichier
+tb_permissions_fenetres		NFI		nouveau fichier
+tb_permissions_modules		NFI		nouveau fichier
+tb_permissions_options		NFI		nouveau fichier
+tb_categorie_produit		FIC-	tb_categorie_produit	Fichier supprimé tb_categorie_produit
+tb_client		FIC-	tb_client	Fichier supprimé tb_client
+tb_colisage_produit		FIC-	tb_colisage_produit	Fichier supprimé tb_colisage_produit
+tb_comptabilite_client		FIC-	tb_comptabilite_client	Fichier supprimé tb_comptabilite_client
+tb_bon_entree_sortie		FIC-	tb_bon_entree_sortie	Fichier supprimé tb_bon_entree_sortie
+tb_comptes		FIC-	tb_comptes	Fichier supprimé tb_comptes

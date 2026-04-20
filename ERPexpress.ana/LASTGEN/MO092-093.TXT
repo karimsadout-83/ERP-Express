@@ -1,0 +1,10 @@
+//MO092-093.TXT ANA00092 TO ANA00093
+tb_depot		TAR	2601	nouvelle taille enregistrement : 2601
+tb_depot	DOSSIER	RUB+		DOSSIER est une nouvelle rubrique
+tb_depot	Compteur_Bon_Commande	RUB+		Compteur_Bon_Commande est une nouvelle rubrique
+tb_depot	Compteur_Bon_Devis	RUB+		Compteur_Bon_Devis est une nouvelle rubrique
+tb_depot	Compteur_FactureProformat	RUB+		Compteur_FactureProformat est une nouvelle rubrique
+tb_depot	Compteur_Bon_Entree	RUB+		Compteur_Bon_Entree est une nouvelle rubrique
+tb_depot	Compteur_Bon_Sortie	RUB+		Compteur_Bon_Sortie est une nouvelle rubrique
+tb_depot	Compteur_Bon_Transfert	RUB+		Compteur_Bon_Transfert est une nouvelle rubrique
+tb_depot	Bon_Entree_Sortie_Counter	RUB-		la rubrique Bon_Entree_Sortie_Counter est supprimée

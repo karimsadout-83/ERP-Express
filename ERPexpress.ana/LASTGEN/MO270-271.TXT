@@ -1,0 +1,2 @@
+//MO270-271.TXT ANA00270 TO ANA00271
+tb_lots_produit	Lot_Cle_Compose	NNR	id_produitnum_lot	ATTENTION : la clé id_produitnum_lot a pour nouveau nom Lot_Cle_Compose

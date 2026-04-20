@@ -1,0 +1,4 @@
+//MO217-218.TXT ANA00217 TO ANA00218
+tb_Bon_Transfer_Fonds		TAR	424	nouvelle taille enregistrement : 424
+tb_Bon_Transfer_Fonds		IDE+*		fichier avec identifiant
+tb_Bon_Transfer_Fonds	id_bon_Transfer_Fonds	CNW	Identifiant automatique (8 octets)$Entier sur 4 octets	la rubrique id_bon_Transfer_Fonds a pour nouveau type Identifiant automatique (8 oct

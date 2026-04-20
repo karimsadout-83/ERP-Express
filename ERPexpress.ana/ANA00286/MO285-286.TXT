@@ -1,0 +1,3 @@
+//MO285-286.TXT ANA00285 TO ANA00286
+TB_FAMILLES_ET_SOUS_FAMILLES		IDE-*		fichier sans identifiant
+TB_FAMILLES_ET_SOUS_FAMILLES	ID_FAMILLES	CNW	Entier sur 8 octets$Identifiant automatique (8 octets)	la rubrique ID_FAMILLES a pour nouveau type Entier sur 8 octets

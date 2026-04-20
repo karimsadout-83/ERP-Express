@@ -1,0 +1,3 @@
+//MO243-244.TXT ANA00243 TO ANA00244
+tb_depot		TAR	2679	nouvelle taille enregistrement : 2679
+tb_depot	Compteur_Bon_Reception	RUB+		Compteur_Bon_Reception est une nouvelle rubrique

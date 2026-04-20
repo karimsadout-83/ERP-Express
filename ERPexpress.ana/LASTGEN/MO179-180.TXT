@@ -1,0 +1,3 @@
+//MO179-180.TXT ANA00179 TO ANA00180
+Connexion_DB		CNX		
+Connexion à '157.173.119.50'		CNX		

@@ -1,0 +1,2 @@
+//MO257-258.TXT ANA00257 TO ANA00258
+tb_stock_par_produit	Id_Composee	NNR	id_depotid_produit	ATTENTION : la clé id_depotid_produit a pour nouveau nom Id_Composee

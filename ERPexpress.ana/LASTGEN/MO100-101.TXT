@@ -1,0 +1,3 @@
+//MO100-101.TXT ANA00100 TO ANA00101
+tb_tresorerie		TAR	1167	nouvelle taille enregistrement : 1167
+tb_tresorerie	Compte	RUB+		Compte est une nouvelle rubrique

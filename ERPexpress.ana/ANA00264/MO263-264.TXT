@@ -1,0 +1,4 @@
+//MO263-264.TXT ANA00263 TO ANA00264
+tb_depot		TAR	2675	nouvelle taille enregistrement : 2675
+tb_depot	id_depot	CNW	Identifiant automatique (8 octets)$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Identifiant automatique (8 oct
+tb_depot	id	RUB-		la clé id est supprimée

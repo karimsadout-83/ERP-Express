@@ -1,0 +1,3 @@
+//MO267-268.TXT ANA00267 TO ANA00268
+tb_versements_client		TAR	1629	nouvelle taille enregistrement : 1629
+tb_versements_client	Status	RUB+		Status est une nouvelle clé

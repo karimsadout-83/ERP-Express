@@ -1,0 +1,4 @@
+//MO289-290.TXT ANA00289 TO ANA00290
+tb_user		TAR	812	nouvelle taille enregistrement : 812
+tb_user		IDE-*		fichier sans identifiant
+tb_user	id_user	CNW	Entier sur 4 octets$Identifiant automatique (8 octets)	la rubrique id_user a pour nouveau type Entier sur 4 octets

@@ -1,0 +1,3 @@
+//MO109-110.TXT ANA00109 TO ANA00110
+tb_tresorerie		NFI		nouveau fichier
+tb_tresorerie		FIC-	tb_tresorerie	Fichier supprimé tb_tresorerie

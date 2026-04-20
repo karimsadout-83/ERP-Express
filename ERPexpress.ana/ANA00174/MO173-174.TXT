@@ -1,0 +1,4 @@
+//MO173-174.TXT ANA00173 TO ANA00174
+tb_depot		TAR	2642	nouvelle taille enregistrement : 2642
+tb_depot	ID_TRESORERIES	RUB+		ID_TRESORERIES est une nouvelle rubrique
+tb_depot	ID_VERSEMENTS	RUB+		ID_VERSEMENTS est une nouvelle rubrique

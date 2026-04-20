@@ -1,0 +1,4 @@
+//MO194-195.TXT ANA00194 TO ANA00195
+tb_Employes		TAR	1468	nouvelle taille enregistrement : 1468
+tb_Employes	Vendeur	RUB+		Vendeur est une nouvelle clé
+tb_Employes	Status	CNW	Booléen$Entier sur 1 octet	la rubrique Status a pour nouveau type Booléen

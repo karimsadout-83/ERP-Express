@@ -1,0 +1,4 @@
+//MO220-221.TXT ANA00220 TO ANA00221
+tb_modules		TAR	115	nouvelle taille enregistrement : 115
+tb_modules		IDE-*		fichier sans identifiant
+tb_modules	id_Module	CNW	Entier sur 4 octets$Identifiant automatique (8 octets)	la rubrique id_Module a pour nouveau type Entier sur 4 octets

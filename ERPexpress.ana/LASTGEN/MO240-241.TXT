@@ -1,0 +1,2 @@
+//MO240-241.TXT ANA00240 TO ANA00241
+tb_fournisseur	nom_fournisseur	CLEU*		la rubrique nom_fournisseur est maintenant une clé

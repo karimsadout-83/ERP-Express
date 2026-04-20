@@ -1,0 +1,3 @@
+//MO241-242.TXT ANA00241 TO ANA00242
+TB_BON_RECEPTION		TAR	818	nouvelle taille enregistrement : 818
+TB_BON_RECEPTION	Num_BL_Fournisseur	RUB+		Num_BL_Fournisseur est une nouvelle rubrique

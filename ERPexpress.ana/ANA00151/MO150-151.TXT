@@ -1,0 +1,2 @@
+//MO150-151.TXT ANA00150 TO ANA00151
+tb_categorie_produit	Nom_categorie_produit	CLEU*		la rubrique Nom_categorie_produit est maintenant une clé

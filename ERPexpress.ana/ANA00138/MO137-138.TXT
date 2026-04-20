@@ -1,0 +1,4 @@
+//MO137-138.TXT ANA00137 TO ANA00138
+ST_EXENT_		NFI		nouveau fichier
+ST_EXENT_		FIC-	ST_EXENT_	Fichier supprimé ST_EXENT_
+ST_EXENT_		FRN		

@@ -1,0 +1,4 @@
+//MO208-209.TXT ANA00208 TO ANA00209
+tb_tresorerie		TAR	1395	nouvelle taille enregistrement : 1395
+tb_tresorerie	id	RUB+		id est une nouvelle clé
+tb_tresorerie	id_tresorerie	CNW	Entier sur 8 octets$Identifiant automatique (8 octets)	la rubrique id_tresorerie a pour nouveau type Entier sur 8 octets

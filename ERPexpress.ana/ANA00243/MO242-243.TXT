@@ -1,0 +1,8 @@
+//MO242-243.TXT ANA00242 TO ANA00243
+TB_BON_RECEPTION		TAR	937	nouvelle taille enregistrement : 937
+TB_BON_RECEPTION	id_depot	RUB+		id_depot est une nouvelle clé
+TB_BON_RECEPTION	Num_Bon_Reception	CLEU*		la rubrique Num_Bon_Reception est maintenant une clé
+TB_BON_RECEPTION	Num_BL_Fournisseur	CLEU*		la rubrique Num_BL_Fournisseur est maintenant une clé
+TB_BON_RECEPTION	Num_Facture_Achat	CLEN*		la rubrique Num_Facture_Achat est maintenant une clé
+TB_BON_RECEPTION	Status	RUB+		Status est une nouvelle rubrique
+TB_BON_RECEPTION	Status_icon	RUB+		Status_icon est une nouvelle rubrique

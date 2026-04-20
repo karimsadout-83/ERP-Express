@@ -1,0 +1,8 @@
+//MO168-169.TXT ANA00168 TO ANA00169
+tb_versements_client		TAR	1404	nouvelle taille enregistrement : 1404
+tb_versements_client	id_versements_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_versements_client a pour nouveau type Entier sur 8 octets
+tb_versements_client	id_Tresorerie	CLEU*		la rubrique id_Tresorerie est maintenant une clé
+tb_versements_client	id_Tresorerie	CNW	Entier sur 8 octets$Entier non signé sur 8 octets	la rubrique id_Tresorerie a pour nouveau type Entier sur 8 octets
+tb_tresorerie		TAR	1274	nouvelle taille enregistrement : 1274
+tb_tresorerie	id_tresorerie	CNW	Entier sur 8 octets$Entier non signé sur 8 octets	la rubrique id_tresorerie a pour nouveau type Entier sur 8 octets
+tb_tresorerie	id_Referece	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Referece a pour nouveau type Entier sur 8 octets

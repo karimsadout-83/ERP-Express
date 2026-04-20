@@ -1,0 +1,3 @@
+//MO148-149.TXT ANA00148 TO ANA00149
+Contrainte_Utilisateurs_Permissions		MCL	1,n->0,n	
+Contrainte_Utilisateurs_Permissions		MCL	0,1->1,1	

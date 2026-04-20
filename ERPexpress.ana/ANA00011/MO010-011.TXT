@@ -1,0 +1,2 @@
+//MO010-011.TXT ANA00010 TO ANA00011
+tb_mouvements_stock	date_creation	CLEN		la rubrique date_creation est maintenant une clé

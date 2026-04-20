@@ -1,0 +1,4 @@
+//MO130-131.TXT ANA00130 TO ANA00131
+tb_tresorerie	id_Depot	CLEN		la rubrique id_Depot est maintenant une clé
+tb_tresorerie	id_Referece	CLEN		la rubrique id_Referece est maintenant une clé
+tb_tresorerie	id_Client	CLEN		la rubrique id_Client est maintenant une clé

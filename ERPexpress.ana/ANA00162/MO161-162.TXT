@@ -1,0 +1,4 @@
+//MO161-162.TXT ANA00161 TO ANA00162
+tb_mouvements_stock		TAR	687	nouvelle taille enregistrement : 687
+tb_mouvements_stock	Id_Bon_Attache	RUB+		Id_Bon_Attache est une nouvelle clé
+Contrainte_bonAtache_entree_sortie_tb_mouvements_stock		NWL	tb_bon_entree_sortie (id_Bon_Attache) et tb_mouvements_stock (Id_Bon_Attache)	Nouvelle liaison entre les fichiers tb_bon_entree_sortie (id_Bon_Attache) et tb_mouvements_stock (Id_Bon_Attache)

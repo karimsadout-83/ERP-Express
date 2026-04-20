@@ -1,0 +1,3 @@
+//MO131-132.TXT ANA00131 TO ANA00132
+tb_versements_client		TAR	905	nouvelle taille enregistrement : 905
+tb_versements_client	Lock	RUB+		Lock est une nouvelle rubrique

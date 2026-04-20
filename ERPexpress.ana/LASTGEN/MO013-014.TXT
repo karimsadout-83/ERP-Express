@@ -1,0 +1,2 @@
+//MO013-014.TXT ANA00013 TO ANA00014
+tb_familles_produit	nom_famille_produit	CLEN		la rubrique nom_famille_produit est maintenant une clé

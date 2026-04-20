@@ -1,0 +1,5 @@
+//MO170-171.TXT ANA00170 TO ANA00171
+tb_versements_client		TAR	998	nouvelle taille enregistrement : 998
+tb_versements_client	id_Tresorerie	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Tresorerie a pour nouveau type Entier sur 8 octets
+tb_tresorerie		TAR	1270	nouvelle taille enregistrement : 1270
+tb_tresorerie	id_tresorerie	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_tresorerie a pour nouveau type Identifiant automatique (8 oct

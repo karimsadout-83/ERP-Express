@@ -1,0 +1,130 @@
+//MO180-181.TXT ANA00180 TO ANA00181
+tb_categorie_produit		TAR	65	nouvelle taille enregistrement : 65
+tb_categorie_produit	id_categorie_produit	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_categorie_produit a pour nouveau type Identifiant automatique (8 oct
+tb_client		TAR	3126	nouvelle taille enregistrement : 3126
+tb_client	id_client	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_client a pour nouveau type Identifiant automatique (8 oct
+tb_client	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_client	id_type_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_type_client a pour nouveau type Entier sur 8 octets
+tb_colisage_produit		TAR	354	nouvelle taille enregistrement : 354
+tb_colisage_produit	id_unite_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_unite_produit a pour nouveau type Entier sur 8 octets
+tb_comptabilite_client		TAR	276	nouvelle taille enregistrement : 276
+tb_comptabilite_client	id_comptabilite_client	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_comptabilite_client a pour nouveau type Identifiant automatique (8 oct
+tb_comptabilite_client	id_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_client a pour nouveau type Entier sur 8 octets
+tb_depot		TAR	2646	nouvelle taille enregistrement : 2646
+tb_depot	id_depot	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_depot a pour nouveau type Identifiant automatique (8 oct
+tb_employee		TAR	229	nouvelle taille enregistrement : 229
+tb_employee	id_emp	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_emp a pour nouveau type Identifiant automatique (8 oct
+tb_employee	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_facture		TAR	862	nouvelle taille enregistrement : 862
+tb_facture	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_facture	id_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_client a pour nouveau type Entier sur 8 octets
+tb_familles_produit		TAR	535	nouvelle taille enregistrement : 535
+tb_familles_produit	id_familles_produits	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_familles_produits a pour nouveau type Identifiant automatique (8 oct
+tb_familles_produit	id_categorie_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_categorie_produit a pour nouveau type Entier sur 8 octets
+tb_fournisseur		TAR	187	nouvelle taille enregistrement : 187
+tb_fournisseur	id_fournisseur	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_fournisseur a pour nouveau type Identifiant automatique (8 oct
+tb_ligne_facture		TAR	245	nouvelle taille enregistrement : 245
+tb_ligne_facture	id_ligne_facture	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_ligne_facture a pour nouveau type Identifiant automatique (8 oct
+tb_ligne_facture	id_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_client a pour nouveau type Entier sur 8 octets
+tb_ligne_facture	id_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_produit a pour nouveau type Entier sur 8 octets
+tb_ligne_facture	id_lot_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_lot_produit a pour nouveau type Entier sur 8 octets
+tb_lots_produit		TAR	1164	nouvelle taille enregistrement : 1164
+tb_lots_produit	id_lot_produit	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_lot_produit a pour nouveau type Identifiant automatique (8 oct
+tb_lots_produit	id_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_produit a pour nouveau type Entier sur 8 octets
+tb_lots_produit	id_TVA	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_TVA a pour nouveau type Entier sur 8 octets
+tb_mode_payment		TAR	339	nouvelle taille enregistrement : 339
+tb_mode_payment	id_mode_payment	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_mode_payment a pour nouveau type Identifiant automatique (8 oct
+tb_mouvements_stock		TAR	711	nouvelle taille enregistrement : 711
+tb_mouvements_stock	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_mouvements_stock	id_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_produit a pour nouveau type Entier sur 8 octets
+tb_mouvements_stock	id_lot_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_lot_produit a pour nouveau type Entier sur 8 octets
+tb_permissions		TAR	145	nouvelle taille enregistrement : 145
+tb_permissions	id_permission	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_permission a pour nouveau type Identifiant automatique (8 oct
+tb_permissions	id_user	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_user a pour nouveau type Entier sur 8 octets
+tb_permissions	id_FEN	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_FEN a pour nouveau type Entier sur 8 octets
+tb_produit		TAR	1128	nouvelle taille enregistrement : 1128
+tb_produit	id_produit	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_produit a pour nouveau type Identifiant automatique (8 oct
+tb_produit	id_categorie_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_categorie_produit a pour nouveau type Entier sur 8 octets
+tb_produit	id_fournisseur	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_fournisseur a pour nouveau type Entier sur 8 octets
+tb_produit	id_unite_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_unite_produit a pour nouveau type Entier sur 8 octets
+tb_produit	id_TVA	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_TVA a pour nouveau type Entier sur 8 octets
+tb_roles_users		TAR	133	nouvelle taille enregistrement : 133
+tb_roles_users	Id_roles_users	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique Id_roles_users a pour nouveau type Identifiant automatique (8 oct
+tb_roles_users	id_user	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_user a pour nouveau type Entier sur 8 octets
+tb_stock		TAR	737	nouvelle taille enregistrement : 737
+tb_stock	id_stock	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_stock a pour nouveau type Identifiant automatique (8 oct
+tb_stock	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_stock	id_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_produit a pour nouveau type Entier sur 8 octets
+tb_stock	id_lot_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_lot_produit a pour nouveau type Entier sur 8 octets
+tb_taux_tva		TAR	21	nouvelle taille enregistrement : 21
+tb_taux_tva	id_tva	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_tva a pour nouveau type Identifiant automatique (8 oct
+tb_type_client		TAR	339	nouvelle taille enregistrement : 339
+tb_type_client	id_type_client	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_type_client a pour nouveau type Identifiant automatique (8 oct
+tb_type_facture		TAR	339	nouvelle taille enregistrement : 339
+tb_type_facture	id_type_facture	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_type_facture a pour nouveau type Identifiant automatique (8 oct
+tb_unite_produit		TAR	441	nouvelle taille enregistrement : 441
+tb_unite_produit	id_unite_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_unite_produit a pour nouveau type Entier sur 8 octets
+tb_user		TAR	816	nouvelle taille enregistrement : 816
+tb_user	id_user	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_user a pour nouveau type Identifiant automatique (8 oct
+tb_user	id_emp	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_emp a pour nouveau type Entier sur 8 octets
+tb_user	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_users		TAR	441	nouvelle taille enregistrement : 441
+tb_users	id_user	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_user a pour nouveau type Identifiant automatique (8 oct
+tb_users	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_users	Id_roles_users	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique Id_roles_users a pour nouveau type Entier sur 8 octets
+tb_versements_client		TAR	1416	nouvelle taille enregistrement : 1416
+tb_versements_client	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_versements_client	id_client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_client a pour nouveau type Entier sur 8 octets
+tb_versements_client	Id_Compte	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique Id_Compte a pour nouveau type Entier sur 8 octets
+tb_type_versement		TAR	68	nouvelle taille enregistrement : 68
+tb_type_versement	id_type_versement	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_type_versement a pour nouveau type Identifiant automatique (8 oct
+tb_timestamp		TAR	25	nouvelle taille enregistrement : 25
+tb_timestamp	id	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id a pour nouveau type Identifiant automatique (8 oct
+tb_listener		TAR	115	nouvelle taille enregistrement : 115
+tb_listener	id_Listner	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Listner a pour nouveau type Entier sur 8 octets
+tb_listener	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_stock_par_produit		TAR	729	nouvelle taille enregistrement : 729
+tb_stock_par_produit	id_stock	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_stock a pour nouveau type Identifiant automatique (8 oct
+tb_stock_par_produit	id_depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_depot a pour nouveau type Entier sur 8 octets
+tb_stock_par_produit	id_produit	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_produit a pour nouveau type Entier sur 8 octets
+tb_bon_entree_sortie		TAR	620	nouvelle taille enregistrement : 620
+tb_bon_entree_sortie	id_Depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Depot a pour nouveau type Entier sur 8 octets
+tb_devices		TAR	532	nouvelle taille enregistrement : 532
+tb_devices	id_Licence	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Licence a pour nouveau type Identifiant automatique (8 oct
+tb_tresorerie		TAR	1282	nouvelle taille enregistrement : 1282
+tb_tresorerie	id_Depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Depot a pour nouveau type Entier sur 8 octets
+tb_tresorerie	id_Compte	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Compte a pour nouveau type Entier sur 8 octets
+tb_tresorerie	id_Client	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Client a pour nouveau type Entier sur 8 octets
+tb_etat_bancaire		TAR	219	nouvelle taille enregistrement : 219
+tb_etat_bancaire	id_Etat_bancaire	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Etat_bancaire a pour nouveau type Identifiant automatique (8 oct
+tb_comptes		TAR	352	nouvelle taille enregistrement : 352
+tb_comptes	id_Compte	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Compte a pour nouveau type Identifiant automatique (8 oct
+tb_comptes	id_Depot	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Depot a pour nouveau type Entier sur 8 octets
+tb_motif_encaissement_decaissement		TAR	219	nouvelle taille enregistrement : 219
+tb_motif_encaissement_decaissement	id_motif	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_motif a pour nouveau type Identifiant automatique (8 oct
+tb_libelle_encaissement_decaissement		TAR	219	nouvelle taille enregistrement : 219
+tb_libelle_encaissement_decaissement	id	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id a pour nouveau type Identifiant automatique (8 oct
+tb_fenetres		TAR	127	nouvelle taille enregistrement : 127
+tb_fenetres	id_FEN	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_FEN a pour nouveau type Identifiant automatique (8 oct
+tb_fenetres	id_Module	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Module a pour nouveau type Entier sur 8 octets
+tb_modules		TAR	119	nouvelle taille enregistrement : 119
+tb_modules	id_Module	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Module a pour nouveau type Identifiant automatique (8 oct
+tb_permissions_autorisations		TAR	1061	nouvelle taille enregistrement : 1061
+tb_permissions_autorisations	id_autorisations	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_autorisations a pour nouveau type Identifiant automatique (8 oct
+tb_permissions_autorisations	id_Permissions_module	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Permissions_module a pour nouveau type Entier sur 8 octets
+tb_permissions_autorisations	id_permissions_Options	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_permissions_Options a pour nouveau type Entier sur 8 octets
+tb_permissions_autorisations	id_User	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_User a pour nouveau type Entier sur 8 octets
+tb_permissions_fenetres		TAR	331	nouvelle taille enregistrement : 331
+tb_permissions_fenetres	id_Permissions_Fenetre	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Permissions_Fenetre a pour nouveau type Identifiant automatique (8 oct
+tb_permissions_fenetres	id_Permissions_Module	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Permissions_Module a pour nouveau type Entier sur 8 octets
+tb_permissions_modules		TAR	119	nouvelle taille enregistrement : 119
+tb_permissions_modules	id_Permissions_Module	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_Permissions_Module a pour nouveau type Identifiant automatique (8 oct
+tb_permissions_options		TAR	942	nouvelle taille enregistrement : 942
+tb_permissions_options	id_permissions_Options	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_permissions_Options a pour nouveau type Identifiant automatique (8 oct
+tb_permissions_options	id_Permissions_module	CNW	Entier sur 8 octets$Entier sur 4 octets	la rubrique id_Permissions_module a pour nouveau type Entier sur 8 octets
+tb_ligne_bon_entree_sortie		FIC-	tb_ligne_bon_entree_sortie	Fichier supprimé tb_ligne_bon_entree_sortie
+Sheet1$		FIC-	Sheet1$	Fichier supprimé Sheet1$
+A1$		FIC-	A1$	Fichier supprimé A1$
+ENTREE_SORTIE		FIC-	ENTREE_SORTIE	Fichier supprimé ENTREE_SORTIE
+Feuil1$		FIC-	Feuil1$	Fichier supprimé Feuil1$
+tb_client_alger$		FIC-	tb_client_alger$	Fichier supprimé tb_client_alger$

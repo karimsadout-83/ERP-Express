@@ -1,0 +1,3 @@
+//MO188-189.TXT ANA00188 TO ANA00189
+tb_depot		TAR	2650	nouvelle taille enregistrement : 2650
+tb_depot	Compteur_Facture_Achat	RUB+		Compteur_Facture_Achat est une nouvelle rubrique

@@ -1,0 +1,6 @@
+//MO192-193.TXT ANA00192 TO ANA00193
+tb_Employes		TAR	1467	nouvelle taille enregistrement : 1467
+tb_Employes	Saisie_par	RUB+		Saisie_par est une nouvelle rubrique
+tb_Employes	Saisie_le	RUB+		Saisie_le est une nouvelle rubrique
+tb_Employes	Modifie_par	RUB+		Modifie_par est une nouvelle rubrique
+tb_Employes	Modifie_le	RUB+		Modifie_le est une nouvelle rubrique

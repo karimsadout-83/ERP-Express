@@ -1,0 +1,2 @@
+//MO216-217.TXT ANA00216 TO ANA00217
+tb_Bon_Transfer_Fonds	Date	CLEN*		la rubrique Date est maintenant une clé

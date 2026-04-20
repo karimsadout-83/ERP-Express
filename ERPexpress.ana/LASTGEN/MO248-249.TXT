@@ -1,0 +1,3 @@
+//MO248-249.TXT ANA00248 TO ANA00249
+TB_LIGNES_BON_RECEPTION	ID_BON_RECEPTION	NNR	id_facture	ATTENTION : la clé id_facture a pour nouveau nom ID_BON_RECEPTION
+TB_LIGNES_BON_RECEPTION	ID_BON_RECEPTION	CNW	Entier sur 8 octets$Entier non signé sur 8 octets	la rubrique ID_BON_RECEPTION a pour nouveau type Entier sur 8 octets

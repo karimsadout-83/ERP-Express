@@ -1,0 +1,13 @@
+//MO117-118.TXT ANA00117 TO ANA00118
+tb_versements_client		TAR	904	nouvelle taille enregistrement : 904
+tb_versements_client		IDE+		fichier avec identifiant
+tb_versements_client	id_versements_client	CNW	Identifiant automatique (4 octets)$Entier sur 4 octets	la rubrique id_versements_client a pour nouveau type Identifiant automatique (4 oct
+tb_versements_client	Reference	TAI-	100	la rubrique Reference a comme nouvelle taille 102 au lieu de 202
+tb_versements_client	id_Tresorerie	CLE-		la rubrique id_Tresorerie n'est plus une clé
+tb_versements_client	Date_Valeur	CNW	Chaîne unicode$Date (aaaammjj)	la rubrique Date_Valeur a pour nouveau type Chaîne unicode
+tb_devices	Token	CLE-		la rubrique Token n'est plus une clé
+tb_tresorerie		IDE+		fichier avec identifiant
+tb_tresorerie	id_tresorerie	CNW	Identifiant automatique (4 octets)$Entier sur 4 octets	la rubrique id_tresorerie a pour nouveau type Identifiant automatique (4 oct
+tb_comptes		TAR	86	nouvelle taille enregistrement : 86
+tb_comptes	id_Depot	CLE-		la rubrique id_Depot n'est plus une clé
+tb_comptes	Compte	TAI-	50	la rubrique Compte a comme nouvelle taille 51 au lieu de 101

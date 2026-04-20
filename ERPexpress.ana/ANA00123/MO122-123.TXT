@@ -1,0 +1,7 @@
+//MO122-123.TXT ANA00122 TO ANA00123
+tb_fenetres		NFI		nouveau fichier
+tb_modules		NFI		nouveau fichier
+tb_permissions_autorisations		NFI		nouveau fichier
+tb_permissions_fenetres		NFI		nouveau fichier
+tb_permissions_modules		NFI		nouveau fichier
+tb_permissions_options		NFI		nouveau fichier

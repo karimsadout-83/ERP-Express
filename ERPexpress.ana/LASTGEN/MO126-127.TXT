@@ -1,0 +1,14 @@
+//MO126-127.TXT ANA00126 TO ANA00127
+tb_permissions_autorisations		TAR	933	nouvelle taille enregistrement : 933
+tb_permissions_autorisations	id_Permissions_module	RUB+		id_Permissions_module est une nouvelle clé
+tb_permissions_autorisations	id_permissions_Options	RUB+		id_permissions_Options est une nouvelle clé
+tb_permissions_autorisations	Nom_Fenetre	RUB+		Nom_Fenetre est une nouvelle clé
+tb_permissions_autorisations	FEN_NAME	RUB+		FEN_NAME est une nouvelle clé
+tb_permissions_autorisations	OPTION	RUB+		OPTION est une nouvelle clé
+tb_permissions_autorisations	OPT	RUB+		OPT est une nouvelle clé
+tb_permissions_autorisations	Valeur1	RUB+		Valeur1 est une nouvelle clé
+tb_permissions_autorisations	Valeur2	RUB+		Valeur2 est une nouvelle clé
+tb_permissions_autorisations	OPTION_NAME	RUB-		la clé OPTION_NAME est supprimée
+tb_permissions_options		TAR	924	nouvelle taille enregistrement : 924
+tb_permissions_options	Valeur1	RUB+		Valeur1 est une nouvelle clé
+tb_permissions_options	Valeur2	RUB+		Valeur2 est une nouvelle clé

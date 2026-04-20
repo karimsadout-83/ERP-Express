@@ -1,0 +1,3 @@
+//MO012-013.TXT ANA00012 TO ANA00013
+tb_mouvements_stock		TAR	210	nouvelle taille enregistrement : 210
+tb_mouvements_stock	quantite	CNW	Décimal$Entier sur 4 octets	la rubrique quantite a pour nouveau type Décimal

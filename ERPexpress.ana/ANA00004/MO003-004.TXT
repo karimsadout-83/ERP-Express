@@ -1,0 +1,2 @@
+//MO003-004.TXT ANA00003 TO ANA00004
+tb_facture	Date_Facture	CLEN		la rubrique Date_Facture est maintenant une clé

@@ -1,0 +1,2 @@
+//MO057-058.TXT ANA00057 TO ANA00058
+tb_timestamp		NFI		nouveau fichier

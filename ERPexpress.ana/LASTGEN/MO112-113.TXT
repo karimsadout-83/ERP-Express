@@ -1,0 +1,2 @@
+//MO112-113.TXT ANA00112 TO ANA00113
+tb_comptes	id_Depot	CLEN		la rubrique id_Depot est maintenant une clé

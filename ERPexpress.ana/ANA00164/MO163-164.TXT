@@ -1,0 +1,3 @@
+//MO163-164.TXT ANA00163 TO ANA00164
+tb_mouvements_stock		TAR	691	nouvelle taille enregistrement : 691
+tb_mouvements_stock	id_mouvements_stock	CNW	Identifiant automatique (8 octets)$Identifiant automatique (4 octets)	la rubrique id_mouvements_stock a pour nouveau type Identifiant automatique (8 oct

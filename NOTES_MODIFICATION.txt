@@ -1,0 +1,8 @@
+*** ETAT FACTURE
+----------------
+1- Ajouter : La presance Facture etc .......
+
+
+
+2-Remove Col_quantié from FEN_FACTURE/TABLE_Ligne_Facture
+3-Remove Col_quantié from FEN_FACTURE/TABLE_Ligne_Facture

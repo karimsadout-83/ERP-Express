@@ -1,0 +1,5 @@
+//MO095-096.TXT ANA00095 TO ANA00096
+tb_depot		TAR	2605	nouvelle taille enregistrement : 2605
+tb_depot	Compteur_Devis	RUB+		Compteur_Devis est une nouvelle rubrique
+tb_depot	Compteur_Bon_Sortie	RUB+		Compteur_Bon_Sortie est une nouvelle rubrique
+tb_depot	Compteur_Bon_Devis	RUB-		la rubrique Compteur_Bon_Devis est supprimée

@@ -1,0 +1,3 @@
+//MO060-061.TXT ANA00060 TO ANA00061
+tb_depot		TAR	2475	nouvelle taille enregistrement : 2475
+tb_depot	Date_Ouverture	RUB+		Date_Ouverture est une nouvelle rubrique

@@ -1,0 +1,3 @@
+//MO162-163.TXT ANA00162 TO ANA00163
+Contrainte_bon_entree_sortie_mouvements_stock		DEL	tb_bon_entree_sortie (id_Bon_Entree_Sortie) et tb_mouvements_stock (id_Bon_Entree_Sortie)	Liaison supprimée entre les fichiers tb_bon_entree_sortie (id_Bon_Entree_Sortie) et tb_mouvements_stock (id_Bon_Entree_Sortie)
+Contrainte_bonAtache_entree_sortie_tb_mouvements_stock		DEL	tb_bon_entree_sortie (id_Bon_Attache) et tb_mouvements_stock (Id_Bon_Attache)	Liaison supprimée entre les fichiers tb_bon_entree_sortie (id_Bon_Attache) et tb_mouvements_stock (Id_Bon_Attache)

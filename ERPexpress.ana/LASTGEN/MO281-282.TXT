@@ -1,0 +1,3 @@
+//MO281-282.TXT ANA00281 TO ANA00282
+tb_permissions_modules		IDE-*		fichier sans identifiant
+tb_permissions_modules	id_Permissions_Module	CNW	Entier sur 4 octets$Identifiant automatique (4 octets)	la rubrique id_Permissions_Module a pour nouveau type Entier sur 4 octets

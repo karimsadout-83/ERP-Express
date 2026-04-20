@@ -1,0 +1,3 @@
+//MO113-114.TXT ANA00113 TO ANA00114
+tb_versements_client		TAR	902	nouvelle taille enregistrement : 902
+tb_versements_client	Mode_Payement	RUB+		Mode_Payement est une nouvelle rubrique

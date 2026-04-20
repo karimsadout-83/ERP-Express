@@ -1,0 +1,5 @@
+//MO028-029.TXT ANA00028 TO ANA00029
+tb_ligne_facture		TAR	332	nouvelle taille enregistrement : 332
+tb_ligne_facture	id_facture	CNW	Entier sur 4 octets$Chaîne unicode	la rubrique id_facture a pour nouveau type Entier sur 4 octets
+tb_mouvements_stock		TAR	356	nouvelle taille enregistrement : 356
+tb_mouvements_stock	Status	CNW	Entier sur 1 octet$Mémo texte unicode	la rubrique Status a pour nouveau type Entier sur 1 octet

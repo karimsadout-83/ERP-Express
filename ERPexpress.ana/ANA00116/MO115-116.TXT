@@ -1,0 +1,5 @@
+//MO115-116.TXT ANA00115 TO ANA00116
+tb_versements_client		TAR	911	nouvelle taille enregistrement : 911
+tb_versements_client	Reference	RUB+		Reference est une nouvelle rubrique
+tb_versements_client	Date_Echeance	RUB+		Date_Echeance est une nouvelle rubrique
+tb_versements_client	Document	RUB-		la rubrique Document est supprimée

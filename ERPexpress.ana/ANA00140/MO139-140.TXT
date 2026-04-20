@@ -1,0 +1,2 @@
+//MO139-140.TXT ANA00139 TO ANA00140
+tb_versements_client		FIC-	tb_versements_client	Fichier supprimé tb_versements_client

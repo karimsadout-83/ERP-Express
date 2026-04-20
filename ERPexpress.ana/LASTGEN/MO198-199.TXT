@@ -1,0 +1,3 @@
+//MO198-199.TXT ANA00198 TO ANA00199
+tb_tresorerie		TAR	1286	nouvelle taille enregistrement : 1286
+tb_tresorerie	id_vendeur	RUB+		id_vendeur est une nouvelle clé

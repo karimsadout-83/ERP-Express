@@ -1,0 +1,3 @@
+//MO195-196.TXT ANA00195 TO ANA00196
+tb_Employes	Vendeur	CNW	Entier sur 1 octet$Booléen	la rubrique Vendeur a pour nouveau type Entier sur 1 octet
+tb_Employes	Status	CNW	Entier sur 1 octet$Booléen	la rubrique Status a pour nouveau type Entier sur 1 octet

@@ -1,0 +1,2 @@
+//MO221-222.TXT ANA00221 TO ANA00222
+tb_permissions		FIC-	tb_permissions	Fichier supprimé tb_permissions

@@ -1,0 +1,3 @@
+//MO124-125.TXT ANA00124 TO ANA00125
+tb_permissions_options		NFI		nouveau fichier
+tb_permissions_options		FIC-	tb_permissions_options	Fichier supprimé tb_permissions_options

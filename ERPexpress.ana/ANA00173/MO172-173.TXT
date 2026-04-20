@@ -1,0 +1,2 @@
+//MO172-173.TXT ANA00172 TO ANA00173
+tb_versements_client	id_versements_client	CNW	Entier sur 8 octets$Entier non signé sur 8 octets	la rubrique id_versements_client a pour nouveau type Entier sur 8 octets

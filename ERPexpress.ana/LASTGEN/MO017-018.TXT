@@ -1,0 +1,3 @@
+//MO017-018.TXT ANA00017 TO ANA00018
+tb_versements_client		TAR	475	nouvelle taille enregistrement : 475
+tb_versements_client	Type_Versement	RUB+		Type_Versement est une nouvelle rubrique

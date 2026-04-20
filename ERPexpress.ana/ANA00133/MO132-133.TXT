@@ -1,0 +1,3 @@
+//MO132-133.TXT ANA00132 TO ANA00133
+tb_permissions_autorisations		TAR	1035	nouvelle taille enregistrement : 1035
+tb_permissions_autorisations	Utilisateur	RUB+		Utilisateur est une nouvelle rubrique

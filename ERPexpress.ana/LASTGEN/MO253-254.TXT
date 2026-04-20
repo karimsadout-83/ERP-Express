@@ -1,0 +1,2 @@
+//MO253-254.TXT ANA00253 TO ANA00254
+TB_BON_RECEPTION	Num_Facture_Fournisseur	NNR	Num_Facture_Achat	ATTENTION : la clé Num_Facture_Achat a pour nouveau nom Num_Facture_Fournisseur

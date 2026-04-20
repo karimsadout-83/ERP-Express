@@ -1,0 +1,4 @@
+//MO213-214.TXT ANA00213 TO ANA00214
+Connexion_DB_Localhost		CNX		
+Connexion à 'erpx-server'		CNX		
+tb_versements_client		FRN		

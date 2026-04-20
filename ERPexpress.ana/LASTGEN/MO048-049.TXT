@@ -1,0 +1,3 @@
+//MO048-049.TXT ANA00048 TO ANA00049
+tb_lots_produit		TAR	1140	nouvelle taille enregistrement : 1140
+tb_lots_produit	id_unite	RUB+		id_unite est une nouvelle clé

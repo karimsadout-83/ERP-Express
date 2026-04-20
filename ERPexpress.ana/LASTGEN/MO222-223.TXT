@@ -1,0 +1,3 @@
+//MO222-223.TXT ANA00222 TO ANA00223
+tb_Bon_Transfer_Fonds		TAR	428	nouvelle taille enregistrement : 428
+tb_Bon_Transfer_Fonds	id_depot	RUB+		id_depot est une nouvelle clé

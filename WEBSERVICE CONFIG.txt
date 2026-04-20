@@ -1,0 +1,2 @@
+http://157.173.119.50/ERPX_WEBSERVICE_WEB/awws/index.htm
+http://157.173.119.50/ERPX_WEBSERVICE_WEB/awws/ERPX_Webservice2.awws?wsdl

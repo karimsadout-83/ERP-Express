@@ -1,0 +1,4 @@
+//MO234-235.TXT ANA00234 TO ANA00235
+TB_BON_RECEPTION		BASE		La base du fichier est passée de HFSQL Client/Serveur à HFSQL Classic
+TB_BON_RECEPTION		FCNX-	Connexion à 'erpx-server'	
+TB_BON_RECEPTION		FRN		

@@ -1,0 +1,63 @@
+//MO075-076.TXT ANA00075 TO ANA00076
+tb_categorie_produit		NFI		nouveau fichier
+tb_client		NFI		nouveau fichier
+tb_colisage_produit		NFI		nouveau fichier
+tb_comptabilite_client		NFI		nouveau fichier
+tb_depot		NFI		nouveau fichier
+tb_employee		NFI		nouveau fichier
+tb_facture		NFI		nouveau fichier
+tb_familles_produit		NFI		nouveau fichier
+tb_fournisseur		NFI		nouveau fichier
+tb_ligne_facture		NFI		nouveau fichier
+tb_lots_produit		NFI		nouveau fichier
+tb_mode_payment		NFI		nouveau fichier
+tb_mouvements_stock		NFI		nouveau fichier
+tb_permissions		NFI		nouveau fichier
+tb_produit		NFI		nouveau fichier
+tb_roles_users		NFI		nouveau fichier
+tb_stock		NFI		nouveau fichier
+tb_taux_tva		NFI		nouveau fichier
+tb_type_client		NFI		nouveau fichier
+tb_type_facture		NFI		nouveau fichier
+tb_unite_produit		NFI		nouveau fichier
+tb_user		NFI		nouveau fichier
+tb_users		NFI		nouveau fichier
+tb_versements_client		NFI		nouveau fichier
+tb_type_versement		NFI		nouveau fichier
+tb_timestamp		NFI		nouveau fichier
+tb_listener		NFI		nouveau fichier
+tb_stock_par_produit		NFI		nouveau fichier
+tb_bon_entree_sortie		NFI		nouveau fichier
+tb_devices		NFI		nouveau fichier
+tb_ligne_bon_entree_sortie		NFI		nouveau fichier
+tb_categorie_produit		FIC-	tb_categorie_produit	Fichier supprimé tb_categorie_produit
+tb_client		FIC-	tb_client	Fichier supprimé tb_client
+tb_colisage_produit		FIC-	tb_colisage_produit	Fichier supprimé tb_colisage_produit
+tb_comptabilite_client		FIC-	tb_comptabilite_client	Fichier supprimé tb_comptabilite_client
+tb_depot		FIC-	tb_depot	Fichier supprimé tb_depot
+tb_employee		FIC-	tb_employee	Fichier supprimé tb_employee
+tb_facture		FIC-	tb_facture	Fichier supprimé tb_facture
+tb_familles_produit		FIC-	tb_familles_produit	Fichier supprimé tb_familles_produit
+tb_fournisseur		FIC-	tb_fournisseur	Fichier supprimé tb_fournisseur
+tb_ligne_facture		FIC-	tb_ligne_facture	Fichier supprimé tb_ligne_facture
+tb_lots_produit		FIC-	tb_lots_produit	Fichier supprimé tb_lots_produit
+tb_mode_payment		FIC-	tb_mode_payment	Fichier supprimé tb_mode_payment
+tb_mouvements_stock		FIC-	tb_mouvements_stock	Fichier supprimé tb_mouvements_stock
+tb_permissions		FIC-	tb_permissions	Fichier supprimé tb_permissions
+tb_produit		FIC-	tb_produit	Fichier supprimé tb_produit
+tb_roles_users		FIC-	tb_roles_users	Fichier supprimé tb_roles_users
+tb_stock		FIC-	tb_stock	Fichier supprimé tb_stock
+tb_taux_tva		FIC-	tb_taux_tva	Fichier supprimé tb_taux_tva
+tb_type_client		FIC-	tb_type_client	Fichier supprimé tb_type_client
+tb_type_facture		FIC-	tb_type_facture	Fichier supprimé tb_type_facture
+tb_unite_produit		FIC-	tb_unite_produit	Fichier supprimé tb_unite_produit
+tb_user		FIC-	tb_user	Fichier supprimé tb_user
+tb_users		FIC-	tb_users	Fichier supprimé tb_users
+tb_versements_client		FIC-	tb_versements_client	Fichier supprimé tb_versements_client
+tb_type_versement		FIC-	tb_type_versement	Fichier supprimé tb_type_versement
+tb_timestamp		FIC-	tb_timestamp	Fichier supprimé tb_timestamp
+tb_listener		FIC-	tb_listener	Fichier supprimé tb_listener
+tb_stock_par_produit		FIC-	tb_stock_par_produit	Fichier supprimé tb_stock_par_produit
+tb_bon_entree_sortie		FIC-	tb_bon_entree_sortie	Fichier supprimé tb_bon_entree_sortie
+tb_devices		FIC-	tb_devices	Fichier supprimé tb_devices
+tb_ligne_bon_entree_sortie		FIC-	tb_ligne_bon_entree_sortie	Fichier supprimé tb_ligne_bon_entree_sortie

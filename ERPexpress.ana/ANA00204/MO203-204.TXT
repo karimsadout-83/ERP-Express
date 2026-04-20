@@ -1,0 +1,4 @@
+//MO203-204.TXT ANA00203 TO ANA00204
+tb_depot		TAR	2659	nouvelle taille enregistrement : 2659
+tb_depot	id	RUB+		id est une nouvelle clé
+tb_depot	id_depot	CNW	Entier sur 4 octets$Identifiant automatique (8 octets)	la rubrique id_depot a pour nouveau type Entier sur 4 octets

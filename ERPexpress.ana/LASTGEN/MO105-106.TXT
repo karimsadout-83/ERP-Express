@@ -1,0 +1,3 @@
+//MO105-106.TXT ANA00105 TO ANA00106
+tb_devices	Token	CLEN		la rubrique Token est maintenant une clé
+tb_tresorerie		NFI		nouveau fichier

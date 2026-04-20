@@ -1,0 +1,4 @@
+//MO199-200.TXT ANA00199 TO ANA00200
+tb_versements_client		TAR	1521	nouvelle taille enregistrement : 1521
+tb_versements_client	id_vendeur	RUB+		id_vendeur est une nouvelle clé
+tb_versements_client	Vendeur	RUB+		Vendeur est une nouvelle clé

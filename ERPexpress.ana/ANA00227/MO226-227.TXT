@@ -1,0 +1,3 @@
+//MO226-227.TXT ANA00226 TO ANA00227
+tb_facture		TAR	858	nouvelle taille enregistrement : 858
+tb_facture	id_depot	CNW	Entier non signé sur 4 octets$Entier sur 8 octets	la rubrique id_depot a pour nouveau type Entier non signé sur 4 octets

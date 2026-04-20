@@ -1,0 +1,4 @@
+//MO205-206.TXT ANA00205 TO ANA00206
+tb_client		TAR	3134	nouvelle taille enregistrement : 3134
+tb_client	id	RUB+		id est une nouvelle clé
+tb_client	id_client	CNW	Entier sur 4 octets$Identifiant automatique (8 octets)	la rubrique id_client a pour nouveau type Entier sur 4 octets

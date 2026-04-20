@@ -1,0 +1,5 @@
+//MO151-152.TXT ANA00151 TO ANA00152
+tb_versements_client		TAR	994	nouvelle taille enregistrement : 994
+tb_versements_client	num_bon_versement	TAI+	78	la rubrique num_bon_versement a comme nouvelle taille 102 au lieu de 24
+tb_tresorerie		TAR	1266	nouvelle taille enregistrement : 1266
+tb_tresorerie	Num_Bon_Versement	CNW	Chaîne unicode$Chaîne	la rubrique Num_Bon_Versement a pour nouveau type Chaîne unicode

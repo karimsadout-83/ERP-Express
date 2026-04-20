@@ -1,0 +1,6 @@
+//MO167-168.TXT ANA00167 TO ANA00168
+tb_versements_client		TAR	1400	nouvelle taille enregistrement : 1400
+tb_versements_client	id_Tresorerie	CNW	Entier non signé sur 8 octets$Entier sur 4 octets	la rubrique id_Tresorerie a pour nouveau type Entier non signé sur 8 octets
+tb_tresorerie		TAR	1270	nouvelle taille enregistrement : 1270
+tb_tresorerie		IDE-*		fichier sans identifiant
+tb_tresorerie	id_tresorerie	CNW	Entier non signé sur 8 octets$Identifiant automatique (4 octets)	la rubrique id_tresorerie a pour nouveau type Entier non signé sur 8 octets

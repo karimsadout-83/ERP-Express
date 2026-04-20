@@ -1,0 +1,2 @@
+//MO256-257.TXT ANA00256 TO ANA00257
+tb_stock_par_produit	id_depotid_produit	RUB+		id_depotid_produit est une nouvelle clé

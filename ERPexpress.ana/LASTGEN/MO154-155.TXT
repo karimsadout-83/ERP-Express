@@ -1,0 +1,2 @@
+//MO154-155.TXT ANA00154 TO ANA00155
+tb_Stat_VentesParCategories		FRN		

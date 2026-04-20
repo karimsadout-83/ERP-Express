@@ -1,0 +1,6 @@
+//MO061-062.TXT ANA00061 TO ANA00062
+tb_client		TAR	3101	nouvelle taille enregistrement : 3101
+tb_client	Solde_initial	CNW	Décimal$Monétaire	la rubrique Solde_initial a pour nouveau type Décimal
+tb_client	Sold_Actuel	CNW	Décimal$Monétaire	la rubrique Sold_Actuel a pour nouveau type Décimal
+tb_client	Achats	CNW	Décimal$Monétaire	la rubrique Achats a pour nouveau type Décimal
+tb_client	Versements	CNW	Décimal$Monétaire	la rubrique Versements a pour nouveau type Décimal

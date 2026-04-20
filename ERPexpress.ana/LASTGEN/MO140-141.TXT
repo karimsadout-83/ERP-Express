@@ -1,0 +1,2 @@
+//MO140-141.TXT ANA00140 TO ANA00141
+tb_versements_client		NFI		nouveau fichier

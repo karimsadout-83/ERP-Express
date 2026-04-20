@@ -1,0 +1,4 @@
+//MO210-211.TXT ANA00210 TO ANA00211
+tb_tresorerie		TAR	1391	nouvelle taille enregistrement : 1391
+tb_tresorerie		IDE-*		fichier sans identifiant
+tb_tresorerie	id	RUB-		la clé id est supprimée

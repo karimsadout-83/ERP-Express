@@ -1,0 +1,3 @@
+//MO227-228.TXT ANA00227 TO ANA00228
+tb_depot		TAR	2667	nouvelle taille enregistrement : 2667
+tb_depot	ID_FACTURE	RUB+		ID_FACTURE est une nouvelle clé

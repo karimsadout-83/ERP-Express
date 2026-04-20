@@ -1,0 +1,3 @@
+//MO200-201.TXT ANA00200 TO ANA00201
+tb_tresorerie		TAR	1387	nouvelle taille enregistrement : 1387
+tb_tresorerie	Vendeur	RUB+		Vendeur est une nouvelle clé

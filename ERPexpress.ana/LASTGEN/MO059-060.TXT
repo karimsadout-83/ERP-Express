@@ -1,0 +1,5 @@
+//MO059-060.TXT ANA00059 TO ANA00060
+tb_client		TAR	3113	nouvelle taille enregistrement : 3113
+tb_client	Sold_Actuel	RUB+		Sold_Actuel est une nouvelle rubrique
+tb_client	Achats	RUB+		Achats est une nouvelle rubrique
+tb_client	Versements	RUB+		Versements est une nouvelle rubrique

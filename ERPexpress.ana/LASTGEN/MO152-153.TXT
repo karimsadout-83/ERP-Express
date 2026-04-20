@@ -1,0 +1,2 @@
+//MO152-153.TXT ANA00152 TO ANA00153
+tb_Stat_VentesParCategories		NFI		nouveau fichier

@@ -1,0 +1,4 @@
+//MO224-225.TXT ANA00224 TO ANA00225
+tb_Bon_Transfer_Fonds		TAR	442	nouvelle taille enregistrement : 442
+tb_Bon_Transfer_Fonds	Montant	RUB+		Montant est une nouvelle rubrique
+tb_Bon_Transfer_Fonds	Nbr_Versements	RUB+		Nbr_Versements est une nouvelle rubrique

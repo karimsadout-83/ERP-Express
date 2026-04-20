@@ -1,0 +1,3 @@
+//MO244-245.TXT ANA00244 TO ANA00245
+TB_BON_RECEPTION		TAR	938	nouvelle taille enregistrement : 938
+TB_BON_RECEPTION	Date	CNW	Date (aaaammjj)$Date et Heure (aaaammjjhhmmssccc)	la rubrique Date a pour nouveau type Date (aaaammjj)

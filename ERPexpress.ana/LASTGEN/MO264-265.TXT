@@ -1,0 +1,4 @@
+//MO264-265.TXT ANA00264 TO ANA00265
+tb_devices		TAR	528	nouvelle taille enregistrement : 528
+tb_devices	id_Licence	CNW	Identifiant automatique (4 octets)$Identifiant automatique (8 octets)	la rubrique id_Licence a pour nouveau type Identifiant automatique (4 oct
+tb_devices	Device_Name2	RUB-		la clé Device_Name2 est supprimée
